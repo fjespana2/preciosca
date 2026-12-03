@@ -1,0 +1,96 @@
+{
+  "fase": "ingest",
+  "cuando": "2026-12-03T13:16:48",
+  "pasos": {
+    "nicaragua_normaliza": "ok",
+    "db_ingest": "ok",
+    "export": "ok"
+  },
+  "ingest": {
+    "fecha_corrida": "2026-12-03",
+    "fechas_por_fuente": {
+      "Guatemala": "2026-12-02",
+      "Nicaragua": "2026-11-23"
+    },
+    "por_pais": {
+      "Guatemala": 177,
+      "Honduras": 0,
+      "Nicaragua": 112
+    },
+    "filas_nuevas_por_pais": {
+      "Guatemala": 177,
+      "Honduras": 0,
+      "Nicaragua": 0
+    },
+    "filas_actualizadas_por_pais": {
+      "Guatemala": 0,
+      "Honduras": 0,
+      "Nicaragua": 112
+    },
+    "filas_nuevas": 177,
+    "filas_actualizadas": 112,
+    "total_db": 11402,
+    "tc": {
+      "GTQ": 7.647447,
+      "HNL": 26.90978,
+      "NIO": 36.839149
+    },
+    "tc_fallback": false,
+    "errores": []
+  },
+  "resumen_db": {
+    "total": 11402,
+    "por_pais": {
+      "Guatemala": 7201,
+      "Honduras": 2651,
+      "Nicaragua": 1550
+    },
+    "rango_fechas": [
+      "2026-08-24",
+      "2026-12-02"
+    ],
+    "dias_distintos": 53,
+    "ultimas_corridas": [
+      {
+        "fecha_reporte": "2026-12-03",
+        "ejecutado_en": "2026-12-03T13:16:49",
+        "gt_filas": 177,
+        "hn_filas": 0,
+        "ni_filas": 112,
+        "tc_fallback": 0
+      },
+      {
+        "fecha_reporte": "2026-12-02",
+        "ejecutado_en": "2026-12-02T13:17:09",
+        "gt_filas": 145,
+        "hn_filas": 0,
+        "ni_filas": 112,
+        "tc_fallback": 0
+      },
+      {
+        "fecha_reporte": "2026-12-01",
+        "ejecutado_en": "2026-12-01T13:18:56",
+        "gt_filas": 177,
+        "hn_filas": 343,
+        "ni_filas": 112,
+        "tc_fallback": 0
+      },
+      {
+        "fecha_reporte": "2026-11-30",
+        "ejecutado_en": "2026-11-30T13:20:25",
+        "gt_filas": 178,
+        "hn_filas": 0,
+        "ni_filas": 112,
+        "tc_fallback": 0
+      },
+      {
+        "fecha_reporte": "2026-11-29",
+        "ejecutado_en": "2026-11-29T13:16:46",
+        "gt_filas": 178,
+        "hn_filas": 0,
+        "ni_filas": 112,
+        "tc_fallback": 0
+      }
+    ]
+  }
+}
